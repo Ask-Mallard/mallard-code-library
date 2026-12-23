@@ -23,10 +23,6 @@ because that coefficient now compares nursing with rehab. Choose the reference o
 If the categories do have an order, a proportional-odds model uses it and is more efficient
 (`ordinal-proportional-odds`).
 
-## Learn page
-
-The Learn page this entry names, `analysis.multinomial_regression`, is planned but not yet published.
-
 ## The fixture
 
 2000 patients; log(P(rehab)/P(home)) = −0.5 + 0.6 × treated, log(P(nursing)/P(home)) = −1.0 − 0.8 ×

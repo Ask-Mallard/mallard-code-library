@@ -12,7 +12,6 @@
     "competingEvents": false
   },
 
-  "learn": "analysis.cluster_robust",
 
   "sizing": {
     "calc": "simulation",

@@ -12,7 +12,6 @@
     "competingEvents": false
   },
 
-  "learn": "analysis.mixed_effects",
 
   "sizing": {
     "calc": "simulation",

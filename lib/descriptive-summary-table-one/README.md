@@ -41,10 +41,6 @@ whether percentages use the non-missing count.
 the true age SMD is 0.45. Diabetes is 25% against 35%, a true SMD of 0.22. Length of stay is
 log-normal with a median of 3.32 days and the same in both groups.
 
-## Learn page
-
-The Learn page this entry names, `analysis.descriptive_statistics`, is planned but not yet published.
-
 ## Verification
 
 | Engine | Status |

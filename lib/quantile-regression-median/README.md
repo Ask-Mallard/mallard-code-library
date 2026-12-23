@@ -28,10 +28,6 @@ With an even count the sample median is an interval, and the regression can have
 solutions (R warned "Solution may be nonunique" at 400 rows). The fixture has 401 rows, so both exact
 solvers return the same unique solution and agree to ten digits.
 
-## Learn page
-
-The Learn page this entry names, `analysis.quantile_regression`, is planned but not yet published.
-
 ## Verification
 
 | Engine | Status |

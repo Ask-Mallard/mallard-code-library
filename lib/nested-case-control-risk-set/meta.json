@@ -17,7 +17,6 @@
     "repeatedMeasures": false,
     "competingEvents": false
   },
-  "learn": "design.nested_case_control",
   "sizing": {
     "calc": "none",
     "approach": "bespoke-simulation",

@@ -16,7 +16,6 @@
     "repeatedMeasures": false,
     "competingEvents": false
   },
-  "learn": "analysis.sensitivity",
   "sizing": {
     "calc": "twoMeans",
     "approach": "analytic-power",

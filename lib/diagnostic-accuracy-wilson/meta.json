@@ -12,7 +12,6 @@
     "competingEvents": false
   },
 
-  "learn": "design.diagnostic_accuracy",
 
   "sizing": {
     "calc": "dxAccuracy",

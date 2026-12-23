@@ -12,7 +12,6 @@
     "competingEvents": false
   },
 
-  "learn": "analysis.multinomial_regression",
   "_learn_page_pending": "No Learn page on askmallard.com covers multinomial regression yet. `learn` names the page that is planned for it.",
 
   "sizing": {

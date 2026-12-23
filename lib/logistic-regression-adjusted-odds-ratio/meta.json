@@ -18,7 +18,6 @@
     "repeatedMeasures": false,
     "competingEvents": false
   },
-  "learn": "analysis.logistic_regression",
   "sizing": {
     "calc": "twoProportions",
     "approach": "analytic-power",

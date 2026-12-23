@@ -16,7 +16,6 @@
     "repeatedMeasures": true,
     "competingEvents": false
   },
-  "learn": "analysis.spc_run_charts",
   "sizing": {
     "calc": "none",
     "approach": "fixed-design",

@@ -10,7 +10,6 @@
     "repeatedMeasures": true,
     "competingEvents": false
   },
-  "learn": "analysis.gee",
   "sizing": {
     "calc": "none",
     "approach": "bespoke-simulation",

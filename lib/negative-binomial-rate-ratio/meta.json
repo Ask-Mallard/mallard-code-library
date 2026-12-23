@@ -12,7 +12,6 @@
     "competingEvents": false
   },
 
-  "learn": "analysis.count_regression",
 
   "sizing": {
     "calc": "none",

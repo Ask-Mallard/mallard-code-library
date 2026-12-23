@@ -16,7 +16,6 @@
     "repeatedMeasures": false,
     "competingEvents": false
   },
-  "learn": "analysis.g_computation",
   "sizing": {
     "calc": "twoProportions",
     "approach": "analytic-power",

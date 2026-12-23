@@ -12,7 +12,6 @@
     "competingEvents": false
   },
 
-  "learn": "analysis.ancova",
 
   "sizing": {
     "calc": "twoMeans",

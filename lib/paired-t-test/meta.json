@@ -12,7 +12,6 @@
     "competingEvents": false
   },
 
-  "learn": "analysis.t_test_anova",
 
   "sizing": {
     "calc": "paired",

@@ -16,7 +16,6 @@
     "repeatedMeasures": false,
     "competingEvents": false
   },
-  "learn": "concept.diagnostic_probability",
   "sizing": {
     "calc": "dxAccuracy",
     "approach": "precision"

@@ -18,7 +18,6 @@
     "repeatedMeasures": false,
     "competingEvents": false
   },
-  "learn": "concept.absolute_relative",
   "sizing": {
     "calc": "twoProportions",
     "approach": "analytic-power"

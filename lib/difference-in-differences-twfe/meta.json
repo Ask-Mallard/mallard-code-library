@@ -16,7 +16,6 @@
     "repeatedMeasures": true,
     "competingEvents": false
   },
-  "learn": "design.difference_in_differences",
   "sizing": {
     "calc": "none",
     "approach": "bespoke-simulation",

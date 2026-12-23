@@ -12,7 +12,6 @@
     "competingEvents": true
   },
 
-  "learn": "analysis.competing_risks",
 
   "sizing": {
     "calc": "none",

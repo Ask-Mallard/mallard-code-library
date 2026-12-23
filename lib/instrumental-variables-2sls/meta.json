@@ -16,7 +16,6 @@
     "repeatedMeasures": false,
     "competingEvents": false
   },
-  "learn": "design.mendelian_randomization",
   "sizing": {
     "calc": "none",
     "approach": "bespoke-simulation",

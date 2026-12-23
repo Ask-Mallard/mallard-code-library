@@ -16,7 +16,6 @@
     "repeatedMeasures": false,
     "competingEvents": false
   },
-  "learn": "analysis.prediction_performance",
   "sizing": {
     "calc": "none",
     "approach": "not-applicable",

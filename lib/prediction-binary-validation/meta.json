@@ -2,7 +2,6 @@
   "id": "prediction-binary-validation",
   "title": "Binary prediction: discrimination, calibration and Brier score",
   "summary": "Evaluates fixed-model validation predictions in independent participants. Unweighted complete-data point estimates, with no fitting or tuning of the prediction model on the validation sample.",
-  "learn": "analysis.prediction_performance",
   "engines": {
     "r": "executed",
     "python": "executed"  },

@@ -16,7 +16,6 @@
     "repeatedMeasures": false,
     "competingEvents": false
   },
-  "learn": "analysis.noninferiority",
   "sizing": {
     "calc": "noninferiorityProportions",
     "approach": "analytic-power",

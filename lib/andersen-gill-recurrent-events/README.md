@@ -25,10 +25,6 @@ Time to the first event discards most events. A negative binomial on the total c
 (`negative-binomial-rate-ratio`) is often simpler when event timing does not matter. A shared frailty
 model estimates a conditional (person-specific) ratio instead of this population-average one.
 
-## Learn page
-
-The Learn page this entry names, `analysis.recurrent_events`, is planned but not yet published.
-
 ## The fixture
 
 1000 people followed 1 to 3 years; admissions at 0.8 a year × a gamma frailty (variance 0.5) × 0.7 if

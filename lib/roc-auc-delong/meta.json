@@ -16,7 +16,6 @@
     "repeatedMeasures": false,
     "competingEvents": false
   },
-  "learn": "analysis.roc",
   "sizing": {
     "calc": "dxAccuracy",
     "approach": "precision",
