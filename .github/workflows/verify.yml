@@ -8,7 +8,10 @@ on:
 
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    # PINNED TO 24.04 BECAUSE THE R PACKAGES BELOW ARE POSIT'S NOBLE (24.04) BINARIES. When
+    # ubuntu-latest moved to 26.04 (image 20261214), stringi's prebuilt library could not find
+    # libicui18n.so.74 and EValue failed to load, so the runner and the snapshot must move together.
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
