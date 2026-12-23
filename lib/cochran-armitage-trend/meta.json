@@ -12,7 +12,6 @@
     "competingEvents": false
   },
 
-  "learn": "analysis.dose_response",
 
   "sizing": {
     "calc": "none",

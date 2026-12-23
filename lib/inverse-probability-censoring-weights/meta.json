@@ -16,7 +16,6 @@
     "repeatedMeasures": false,
     "competingEvents": false
   },
-  "learn": "concept.attrition",
   "sizing": {
     "calc": "twoProportions",
     "approach": "analytic-power",

@@ -16,7 +16,6 @@
     "repeatedMeasures": false,
     "competingEvents": false
   },
-  "learn": "concept.multiplicity",
   "sizing": {
     "calc": "twoMeans",
     "approach": "analytic-power",

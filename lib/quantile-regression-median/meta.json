@@ -12,8 +12,6 @@
     "competingEvents": false
   },
 
-  "learn": "analysis.quantile_regression",
-  "_learn_page_pending": "No Learn page on askmallard.com covers quantile regression yet. `learn` names the page that is planned for it.",
 
   "sizing": {
     "calc": "none",

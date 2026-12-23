@@ -16,7 +16,6 @@
     "repeatedMeasures": true,
     "competingEvents": false
   },
-  "learn": "design.controlled_before_after",
   "sizing": {
     "calc": "interruptedTimeSeries",
     "approach": "fixed-design"

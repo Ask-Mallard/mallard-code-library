@@ -16,7 +16,6 @@
     "repeatedMeasures": false,
     "competingEvents": false
   },
-  "learn": "analysis.matching",
   "sizing": {
     "calc": "none",
     "approach": "bespoke-simulation",

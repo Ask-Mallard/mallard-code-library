@@ -16,7 +16,6 @@
     "repeatedMeasures": true,
     "competingEvents": false
   },
-  "learn": "analysis.agreement",
   "sizing": {
     "calc": "none",
     "approach": "precision",

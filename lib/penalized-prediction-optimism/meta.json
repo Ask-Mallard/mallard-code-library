@@ -16,7 +16,6 @@
     "repeatedMeasures": false,
     "competingEvents": false
   },
-  "learn": "analysis.penalized_regression",
   "sizing": {
     "calc": "none",
     "approach": "bespoke-simulation",

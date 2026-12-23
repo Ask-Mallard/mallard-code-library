@@ -12,8 +12,6 @@
     "competingEvents": false
   },
 
-  "learn": "analysis.recurrent_events",
-  "_learn_page_pending": "No Learn page on askmallard.com covers recurrent events yet. `learn` names the page that is planned for it.",
 
   "sizing": {
     "calc": "none",

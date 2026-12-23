@@ -25,6 +25,8 @@ def declarations(root):
     packages = {"r": {}, "python": {}}
     for path in sorted(Path(root).glob("*/meta.json")):
         meta = json.loads(path.read_text())
+        if "learn" in meta:
+            raise ValueError(f"{path}: remove top-level 'learn' because the app's mapping owns Learn links")
         expected = json.loads(path.with_name("expected.json").read_text())
         if not path.with_name("fixture.py").exists():
             raise ValueError(f"{path}: fixture.py is required so the committed fixture is reproducible")

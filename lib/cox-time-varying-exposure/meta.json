@@ -12,7 +12,6 @@
     "competingEvents": false
   },
 
-  "learn": "analysis.time_varying",
 
   "sizing": {
     "calc": "none",

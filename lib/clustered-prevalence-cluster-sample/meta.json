@@ -12,7 +12,6 @@
     "competingEvents": false
   },
 
-  "learn": "analysis.complex_survey",
 
   "sizing": {
     "calc": "proportionPrecision",

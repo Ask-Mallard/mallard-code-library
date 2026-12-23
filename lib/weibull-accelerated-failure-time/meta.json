@@ -12,7 +12,6 @@
     "competingEvents": false
   },
 
-  "learn": "analysis.survival_extensions",
 
   "sizing": {
     "calc": "none",

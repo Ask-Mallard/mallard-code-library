@@ -16,7 +16,6 @@
     "repeatedMeasures": false,
     "competingEvents": false
   },
-  "learn": "concept.calibration",
   "sizing": {
     "calc": "none",
     "approach": "precision",

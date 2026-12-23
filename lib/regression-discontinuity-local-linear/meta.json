@@ -16,7 +16,6 @@
     "repeatedMeasures": false,
     "competingEvents": false
   },
-  "learn": "design.regression_discontinuity",
   "sizing": {
     "calc": "none",
     "approach": "bespoke-simulation",

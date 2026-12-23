@@ -12,7 +12,6 @@
     "competingEvents": false
   },
 
-  "learn": "concept.absolute_relative",
 
   "sizing": {
     "calc": "twoProportions",

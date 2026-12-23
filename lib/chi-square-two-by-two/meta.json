@@ -12,7 +12,6 @@
     "competingEvents": false
   },
 
-  "learn": "analysis.chi_square",
 
   "sizing": {
     "calc": "twoProportions",
